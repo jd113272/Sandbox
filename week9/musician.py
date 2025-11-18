@@ -35,7 +35,7 @@ if __name__ == '__main__':
     assert musician.name == ""
     assert musician.instruments == []
 
-    musician.name = "Lincoln Brewter"
+    musician.name = "Lincoln Brewster"
     musician.instruments.append(Guitar("Fender Lincoln Brewster Stratocaster", 2020, 3419.0))
     musician.instruments.append(Guitar("Ernie Ball Music Man Silhouette Special", 1993, 2499.0))
     print(musician)
